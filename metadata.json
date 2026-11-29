@@ -1,0 +1,11 @@
+{
+  "name": "UTMMS — University Teacher Meeting Management System",
+  "description": "Centralized academic meeting management platform with availability-based smart scheduling, integrated WebRTC audio/video meeting rooms, attendance tracking, minutes, and action-item governance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
